@@ -308,7 +308,7 @@ membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisa
                         
                     </div>
                     <div className='overflow-hidden flex rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110 flex-col relative'
-                        onClick={() => onImageClick(Film1, `Jatuh Cinta Seperti Di Film Film`, true, {
+                        onClick={() => onImageClick(Film5, `Jatuh Cinta Seperti Di Film Film`, true, {
                             isBottom: false,
                             isTop: false,
                             top: 3,
@@ -398,7 +398,7 @@ membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisa
                         />
                     </div>
                     <div className='overflow-hidden flex rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110'
-                        onClick={() => onImageClick(Film5, `Tune In For Love`, true, {
+                        onClick={() => onImageClick(Film1, `Tune In For Love`, true, {
                             isBottom: false,
                             isTop: true,
                             top: 5,
