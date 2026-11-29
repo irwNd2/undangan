@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import NetflixAvatar from '@/lib/assets/Netflix-avatar.png'
 import Logo from '@/lib/assets/NIKAH FIX.webp'
-import HijirPoster from '@/lib/assets/nikahan ijir/Foto/famourapict-287.jpg'
+import HijirPoster from '@/lib/assets/nikahan ijir/Foto/sampul.jpeg'
 import Title from '@/lib/assets/title.svg'
 import DescriptionTitle from '@/lib/assets/family romantis get merried.png'
 import { Button } from "@/components/ui/button";
@@ -68,7 +68,7 @@ export default function Home() {
             <div className="flex flex-col overflow-hidden rounded-lg items-center w-full h-full">
               <Image 
                 src={HijirPoster} 
-                alt="Poster Hijir dan Acha" 
+                alt="Poster Darma" 
                 height={400} 
                 width={400} 
                 className="z-10 rounded-lg"

@@ -14,8 +14,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Acha & Jira: Sebelum Hari H - Nikahfix",
-  description: "Pernikahan Hijir dan Johan",
+  title: "Indra & Darma: Sebelum Hari H - Nikahfix",
+  description: "Pernikahan Darma dan Indra",
 };
 
 export default function RootLayout({

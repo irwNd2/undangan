@@ -4,24 +4,24 @@ import NetflixLogo from '@/lib/assets/Netflix_Symbol_RGB.png'
 import Image from 'next/image'
 import FourKLogo from '@/lib/assets/4k.png'
 import HDLogo from '@/lib/assets/HDlogo.png'
-import Picture1 from '@/lib/assets/nikahan ijir/Foto/famourapict-695.jpg'
-import Picture2 from '@/lib/assets/nikahan ijir/Foto/famourapict-684.jpg'
-import Lamaran from '@/lib/assets/nikahan ijir/Foto/FGL00212.jpg'
-import Nikahan from '@/lib/assets/nikahan ijir/Foto/famourapict-295.jpg'
-import Kenalan from '@/lib/assets/nikahan ijir/Foto/famourapict-652.jpg'
-import Film1 from '@/lib/assets/nikahan ijir/Foto/famourapict-247.jpg'
-import Film2 from '@/lib/assets/nikahan ijir/Foto/famourapict-269.jpg'
-import Film3 from '@/lib/assets/nikahan ijir/Foto/famourapict-280.jpg'
-import Film4 from '@/lib/assets/nikahan ijir/Foto/famourapict-669.jpg'
-import Film5 from '@/lib/assets/nikahan ijir/Foto/famourapict-670.jpg'
-import Film6 from '@/lib/assets/nikahan ijir/Foto/famourapict-683.jpg'
+import Picture1 from '@/lib/assets/nikahan ijir/Foto/6.jpeg'
+import Picture2 from '@/lib/assets/nikahan ijir/Foto/2.jpeg'
+import Lamaran from '@/lib/assets/nikahan ijir/Foto/7.jpeg'
+import Nikahan from '@/lib/assets/nikahan ijir/Foto/8.jpeg'
+import Kenalan from '@/lib/assets/nikahan ijir/Foto/5.jpeg'
+import Film1 from '@/lib/assets/nikahan ijir/Foto/10.jpeg'
+import Film2 from '@/lib/assets/nikahan ijir/Foto/9.jpeg'
+import Film3 from '@/lib/assets/nikahan ijir/Foto/11.jpeg'
+import Film4 from '@/lib/assets/nikahan ijir/Foto/12.jpeg'
+import Film5 from '@/lib/assets/nikahan ijir/Foto/13.jpeg'
+import Film6 from '@/lib/assets/nikahan ijir/Foto/14.jpeg'
 
 import { Button } from '../ui/button'
 import { useState } from 'react'
 import { ImageModal } from '../image-modal'
 import { StaticImport } from 'next/dist/shared/lib/get-img-props'
-import Acha2 from '@/lib/assets/nikahan ijir/Foto/acha2.jpeg'
-import Jira2 from '@/lib/assets/nikahan ijir/Foto/jira2.jpeg'
+import Acha2 from '@/lib/assets/nikahan ijir/Foto/3.jpeg'
+import Jira2 from '@/lib/assets/nikahan ijir/Foto/4.jpeg'
 import MohonDoaRestu from '@/lib/assets/judul film/mohon doa restu.png'
 import AdaApaDenganCinta from '@/lib/assets/judul film/ada apa dengan cinta.png'
 import JatuhCinta from '@/lib/assets/judul film/jatuh cinta seperti di film film.png'
@@ -66,9 +66,9 @@ function MainUndangan() {
         else setIsCoverMovie(false)
     }
 
-    const handleCopy = async () => {
+    const handleCopy = async (val: string) => {
         try {
-            await navigator.clipboard.writeText('490801013568532');
+            await navigator.clipboard.writeText(val);
             setIsCopied(true);
             const timer = setTimeout(() => {
                 setIsCopied(false);
@@ -83,7 +83,7 @@ function MainUndangan() {
     }
 
     const handleGoogleMaps = () => {
-        window.open(`https://www.google.com/maps/search/?api=1&query=-3.486321,119.789700`)
+        window.open(`https://maps.app.goo.gl/QLsTRTnzSAQefbrZ6?g_st=iw`)
     }
   return (
     <>
@@ -105,13 +105,13 @@ function MainUndangan() {
                     />
                     <p className="text-sm font-poppins text-white/70">D O C U M E N T E R</p>
                 </div>
-                <p className='text-xl font-bold -mt-2'>Acha & Jira: Sebelum Hari H</p>
+                <p className='text-xl font-bold -mt-2'>Indra & Darma: Sebelum Hari H</p>
                 <div className='flex gap-2 items-center text-sm'>
                     <p className='text-green-600'>100% match</p>
                     <div className='rounded-[2px] bg-gray-600 flex items-center max-h-4 px-0.5'>
                         <p className='font-poppins text-[10px]'>SU</p>
                     </div>
-                    <p>2024</p>
+                    <p>2026</p>
                     <p>1h 26m</p>
                     <Image
                         src={FourKLogo} 
@@ -129,17 +129,17 @@ function MainUndangan() {
                     />
                 </div>
 
-                <div className='rounded bg-red-600 px-2 py-0.5 text-sm font-bold w-[330px] my-2'>
-                    <p>Cooming soon on Monday, 16 December 2024</p>
+                <div className='rounded bg-red-600 px-2 py-0.5 text-sm font-bold w-max my-2'>
+                    <p>Cooming soon on Wednesday, 02 December 2026</p>
                 </div>
-                <p className='text-sm'>Setelah Acha dan Jira dipertemukan dalam situasi yang tepat, di mana keduanya telah siap untuk memulai hubungan bersama, tibalah mereka di awal perjalanan baru menuju pernikahan.</p>
+                <p className='text-sm'>Setelah Indra dan Darma dipertemukan dalam situasi yang tepat, di mana keduanya telah siap untuk memulai hubungan bersama, tibalah mereka di awal perjalanan baru menuju pernikahan.</p>
                 <p className='text-xs text-gray-500 mt-4'>{`"Segala sesuatu Kami ciptakan berpasang-pasangan agar kamu mengingat (kebesaran Allah)" (Q.S Az-Zariyah: 49)`}</p>
             </div>
             <div className='flex flex-col max-w-[400px] w-full mt-4 gap-2'>
                 <h2 className='font-bold text-lg'>Breaking News</h2>
                 <Image
                     src={Picture2} 
-                    alt="Jira & acha"
+                    alt="Indra & Darma"
                     height={400} 
                     width={400} 
                     className='rounded cursor-pointer'
@@ -153,21 +153,21 @@ function MainUndangan() {
             </div>
             <div className='flex flex-col max-w-[400px] w-full mt-4 gap-2'>
                 <h2 className='font-bold text-lg'>Bride & Groom</h2>
-                <div className='grid grid-cols-2'>
-                    <div className='flex flex-col gap-1'>
+                <div className='grid grid-cols-2 gap-2'>
+                    <div className='flex flex-col'>
                         <div className='max-w-[180px] max-h-[134px] overflow-hidden rounded'>
                             <Image
                                 src={Acha2} 
-                                alt="Foto Acha"
+                                alt="Foto Indra"
                                 height={180} 
                                 width={180} 
                                 className='rounded -mt-8 cursor-pointer'
-                                onClick={() => onImageClick(Acha2, `As'ad Rachman, S.Pd`)}
+                                onClick={() => onImageClick(Acha2, `Bharatu Indra Kurniawan`)}
                             />
                         </div>
                         <div className='grid grid-rows-2'>
-                            <p className='font-bold text-sm'>{`As'ad Rachman, S.Pd`}</p>
-                            <p className='mt-1.5 text-xs'>Putra dari Bapak Abdul Rachman Hafid & Ibu Nurfah</p>
+                            <p className='font-bold text-sm'>{`Bharatu Indra Kurniawan`}</p>
+                            <p className='text-xs'>Anak kedua dari Bapak Johan dan Ibu Isnawati</p>
 
                         </div>
                     </div>
@@ -175,17 +175,17 @@ function MainUndangan() {
                     <div className='max-w-[180px] max-h-[134px] overflow-hidden rounded'>
                         <Image
                             src={Jira2} 
-                            alt="Foto Jira"
+                            alt="Foto Darma"
                             height={180} 
                             width={180} 
                             className='rounded -mt-12 cursor-pointer'
-                            onClick={() => onImageClick(Jira2, `Muhajiratul Haq Suburan, S.Pd., Gr.`)}
+                            onClick={() => onImageClick(Jira2, `Darmawati, A.Md.Kep`)}
                         />
                          
                         </div>
                         <div className='grid grid-rows-2'>
-                            <p className='font-bold text-sm mt-0.5'>{`Muhajiratul Haq Suburan, S.Pd., Gr.`}</p>
-                            <p className='mt-2 text-xs'>Putri dari Bapak Suburan & Ibu Hadiani</p>
+                            <p className='font-bold text-sm mt-0.5'>{`Darmawati, A.Md.Kep`}</p>
+                            <p className='text-xs'>Anak ketiga dari Bapak Syamsuddin dan Ibu Nursiah</p>
                         </div>
                     </div>
                 </div>
@@ -197,64 +197,65 @@ function MainUndangan() {
                     <div className='flex gap-3 items-center'>
                         <Image
                             src={Kenalan} 
-                            alt="Jira & acha"
+                            alt="Indra & Darma"
                             height={200} 
                             width={200} 
                             className='rounded cursor-pointer'
-                            onClick={() => onImageClick(Kenalan, `Episode 1: Kenalan - Acha & Jira`)}
+                            onClick={() => onImageClick(Kenalan, `Episode 1: Perkenalan - Indra & Darma`)}
                             
                         />
                         <div className='flex flex-col gap-3'>
-                            <p>Episode 1: Kenalan</p>
+                            <p>Episode 1: Perkenalan</p>
                             <p className='text-xs text-gray-400'>30m 5s</p>
                         </div>
                     </div>
-                    <p className='text-xs text-gray-400'>Tidak ada yang kebetulan di dunia ini, semua sudah tersusun rapih oleh sang maha kuasa, kita tidak bisa memilih kepada siapa kita akan jatuh cinta, Kami berkenalan pada bulan juli, uniknya kami bertemu di social media yang berakhir saling DM.</p>
+                    <p className='text-xs text-gray-400'>Akhir bulan April 2025 Salah seorang teman memperkenalkan kami berdua, kami melanjutkan perkenalan dan 
+membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisahkan oleh jarak (Mr. Indra berada di Jakarta, Indonesia dan saya sendiri berada di Riyadh, Saudi Arabia)</p>
                 </div>
             
                 <div className='flex flex-col gap-2'>
                     <div className='flex gap-3 items-center'>
                         <Image
                             src={Picture1} 
-                            alt="Jira & acha"
+                            alt="Indra & Darma"
                             height={200} 
                             width={200} 
                             className='rounded cursor-pointer'
-                            onClick={() => onImageClick(Picture1, `Episode 2: Pendekatan - Acha & Jira`)}
+                            onClick={() => onImageClick(Picture1, `Episode 2: Pendekatan - Indra & Darma`)}
                         />
                         <div className='flex flex-col gap-3'>
                             <p>Episode 2: Pendekatan</p>
                             <p className='text-xs text-gray-400'>28m 23s</p>
                         </div>
                     </div>
-                    <p className='text-xs text-gray-400'>Katanya cinta dapat tumbuh dengan kebersamaan, seiring berjalannya waktu kami semakin dekat , kami LDR karena berjarak cukup jauh, tidak ada kata pacaran diantara kami tapi alam seakan terus berkonspirasi untuk menyatukan kami berdua. Pada pertengahan bulan Agustus dia mengajak untuk bertemu pertama kali dan menyampaikan niat seriusnya.</p>
+                    <p className='text-xs text-gray-400'>Seiring berjalannya waktu kami berdua semakin dekat dan merasa cocok (bertukar pikiran tentang berbagai hal) dan uniknya kami berasal dari daerah yang sama (Enrekang) tepatnya di pertengahan bulan September Mr. Indra mengatakan ingin berkomitmen menuju hubungan yg lebih serius dan meyakinkan saya berulang kali </p>
                 </div>
                 <div className='flex flex-col gap-2'>
                     <div className='flex gap-3 items-center'>
                         <Image
                             src={Lamaran} 
-                            alt="Jira & acha"
+                            alt="Indra & Darma"
                             height={200} 
                             width={200} 
                             className='rounded cursor-pointer'
-                            onClick={() => onImageClick(Lamaran, `Episode 3: Lamaran - Acha & Jira`)}
+                            onClick={() => onImageClick(Lamaran, `Episode 3: Lamaran - Indra & Darma`)}
                         />
                         <div className='flex flex-col gap-3'>
                             <p>Episode 3: Lamaran</p>
                             <p className='text-xs text-gray-400'>32m 5s</p>
                         </div>
                     </div>
-                    <p className='text-xs text-gray-400'>Pada tanggal 04 Oktober 2024 keluarganya datang untuk silaturahmi sekaligus membahas soal pernikahan. Kami melangsungkan acara lamaran pada tanggal 26 Oktober 2024.</p>
+                    <p className='text-xs text-gray-400'>Kami terpisah oleh jarak ribuan kilometer tapi itu tidak menghalangi keinginan kami untuk menuju halal. Saya menyelesaikan kontrak kerja bulan April 2026. Dan hari ini tgl 6 Juli 2026 kami melangsungkan lamaran.</p>
                 </div>
                 <div className='flex flex-col gap-2'>
                     <div className='flex gap-3 items-center'>
                         <Image
                             src={Nikahan} 
-                            alt="Jira & acha"
+                            alt="Indra & Darma"
                             height={200} 
                             width={200} 
                             className='rounded cursor-pointer'
-                            onClick={() => onImageClick(Nikahan, `Episode Final: Nikahan - Acha & Jira`)}
+                            onClick={() => onImageClick(Nikahan, `Episode Final: Nikahan - Indra & Darma`)}
                         />
                         <div className='flex flex-col gap-3'>
                             <p className='-mb-3'>{`[Cooming Soon]`}</p>
@@ -317,7 +318,7 @@ function MainUndangan() {
                         })}
                     >
                         <Image
-                            src={Film1} 
+                            src={Film5} 
                             alt="Film 1"
                             height={140} 
                             width={140} 
@@ -393,7 +394,7 @@ function MainUndangan() {
                             alt="Perfect date"
                             height={140} 
                             width={140} 
-                            className='absolute -top-6 left-1'
+                            className='absolute -top-7 left-1'
                         />
                     </div>
                     <div className='overflow-hidden flex rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110'
@@ -413,7 +414,7 @@ function MainUndangan() {
                             </div>
                         </div>
                         <Image
-                            src={Film5} 
+                            src={Film1} 
                             alt="Film 5"
                             height={140} 
                             width={140} 
@@ -463,20 +464,19 @@ function MainUndangan() {
                 <h2 className='font-bold text-lg'>Save The Date</h2>
                 <div className='flex gap-2 text-lg font-black justify-center'>
                     <div className='flex px-2 py-1 bg-red-600 rounded'>
-                        <p>16</p>
+                        <p>02</p>
                     </div>
                     <div className='flex px-2 py-1 bg-red-600 rounded'>
                         <p>Desember</p>
                     </div>
                     <div className='flex px-2 py-1 bg-red-600 rounded'>
-                        <p>2024</p>
+                        <p>2026</p>
                     </div>
                 </div>
                 <div className='flex flex-col font-poppins text-center mt-6 text-sm items-center'>
-                    <p>WAKTU AKAD: PUKUL 10.00 WITA</p>
-                    <p>WAKTU RESEPSI: PUKUL 11.00 - SELESAI</p>
-                    <p>TEMPAT: KOTU, DESA BAMBAPUANG, KEC. ANGGERAJA,</p>
-                    <p>KAB. ENREKANG</p>
+                    <p>Waktu Akad: 10.00 WITA</p>
+                    <p>Waktu Resepsi: 11.00 WITA - Selesai</p>
+                    <p>Alamat: Dusun Lembang, Desa Tungka, Kab. Enrekang</p>
                     <Image
                         src={Lokasi} 
                         alt="Map"
@@ -493,8 +493,8 @@ function MainUndangan() {
             <div className='flex flex-col max-w-[400px] w-full mt-4 gap-3'>
                 <h2 className='font-bold text-lg'>Wedding Gift</h2>
                 <div className='flex flex-col items-center text-center font-poppins'>
-                    <p>BANK: B R I</p>
-                    <p>- a/n : Muhajirahtul Haq Suburan</p>
+                    <p>BANK: B N I</p>
+                    <p>- a/n : Darmayanti</p>
                     <Image
                         src={Bank} 
                         alt="Bank"
@@ -503,7 +503,24 @@ function MainUndangan() {
                         className='-mt-[3.4rem] -ml-4'
                     />
                     
-                    <Button className={`font-poppins border-2 flex items-center -mt-14 ${isCopied ? 'border-gray-400 text-gray-400' : 'border-white'}`} onClick={handleCopy}>
+                    <Button className={`font-poppins border-2 flex items-center -mt-14 ${isCopied ? 'border-gray-400 text-gray-400' : 'border-white'}`} onClick={() => handleCopy('1634624455')}>
+                        <FileStack />
+                        { isCopied && 'TERSALIN' }
+                        { !isCopied && 'SALIN' }
+                        </Button>
+                </div>
+                <div className='flex flex-col items-center text-center font-poppins'>
+                    <p>BANK: B R I</p>
+                    <p>- a/n : INDRA KURNIAWAN</p>
+                    <Image
+                        src={Bank} 
+                        alt="Bank"
+                        height={300} 
+                        width={300} 
+                        className='-mt-[3.4rem] -ml-4'
+                    />
+                    
+                    <Button className={`font-poppins border-2 flex items-center -mt-14 ${isCopied ? 'border-gray-400 text-gray-400' : 'border-white'}`} onClick={() => handleCopy('333001005501506')}>
                         <FileStack />
                         { isCopied && 'TERSALIN' }
                         { !isCopied && 'SALIN' }
