@@ -10,8 +10,8 @@ import Lamaran from '@/lib/assets/nikahan ijir/Foto/7.jpeg'
 import Nikahan from '@/lib/assets/nikahan ijir/Foto/8.jpeg'
 import Kenalan from '@/lib/assets/nikahan ijir/Foto/5.jpeg'
 import Film1 from '@/lib/assets/nikahan ijir/Foto/10.jpeg'
-import Film2 from '@/lib/assets/nikahan ijir/Foto/9.jpeg'
-import Film3 from '@/lib/assets/nikahan ijir/Foto/11.jpeg'
+import Film2 from '@/lib/assets/nikahan ijir/Foto/11.jpeg'
+import Film3 from '@/lib/assets/nikahan ijir/Foto/9.jpeg'
 import Film4 from '@/lib/assets/nikahan ijir/Foto/12.jpeg'
 import Film5 from '@/lib/assets/nikahan ijir/Foto/13.jpeg'
 import Film6 from '@/lib/assets/nikahan ijir/Foto/14.jpeg'
@@ -270,67 +270,6 @@ membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisa
             <div className='flex flex-col max-w-[400px] w-full mt-4 gap-3'>
                 <h2 className='font-bold text-lg'>Our Gallery</h2>
                 <div className='grid grid-cols-3 gap-4'>
-                    <div className='overflow-hidden relative rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110 cursor-pointer'
-                        onClick={() => onImageClick(Film2, `Mohon Doa Restu`, true, {
-                            isBottom: true,
-                            isTop: true,
-                            top: 3,
-                            titleImage: MohonDoaRestu,
-                            titlePosition: 'absolute -bottom-10 left-5',
-                            titleBottom: "Groom's Favorite"
-                        })}
-                    >   
-                        <div className='absolute top-0 right-0 z-30'>
-                            <div className='bg-red-600 flex flex-col text-xs text-white px-1.5 py-0.5 justify-center items-center rounded-bl-md'>
-                                <p className='text-[5px] -mt-1'>TOP</p>
-                                <p className='-mt-1.5 font-bold'>3</p>
-                            </div>
-                        </div>
-                        <Image
-                            src={Film2} 
-                            alt="Film 2"
-                            height={140} 
-                            width={140} 
-                            
-                        />
-                         <Image
-                            src={MohonDoaRestu} 
-                            alt="Mohon doa restu"
-                            height={140} 
-                            width={140} 
-                            className='absolute -bottom-1'
-                        />
-                        <div className='absolute bottom-2 px-1 z-20'>
-                            <div className='flex bg-red-600 rounded px-2.5 py-1 text-[10px] font-bold'>
-                                <p>{`Groom's Favorite`}</p>
-                            </div>
-                        </div>
-                        
-                    </div>
-                    <div className='overflow-hidden flex rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110 flex-col relative'
-                        onClick={() => onImageClick(Film5, `Jatuh Cinta Seperti Di Film Film`, true, {
-                            isBottom: false,
-                            isTop: false,
-                            top: 3,
-                            titleImage: JatuhCinta,
-                            titlePosition: 'absolute -bottom-5 left-5',
-                            titleBottom: "Groom's Favorite"
-                        })}
-                    >
-                        <Image
-                            src={Film5} 
-                            alt="Film 1"
-                            height={140} 
-                            width={140} 
-                        />
-                        <Image
-                            src={JatuhCinta} 
-                            alt="Jatuh cinta seperti di film film"
-                            height={140} 
-                            width={140} 
-                            className='absolute -bottom-6'
-                        />
-                    </div>
                     <div className='overflow-hidden relative rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110'
                         onClick={() => onImageClick(Film3, `Wedding Season`, true, {
                             isBottom: true,
@@ -367,6 +306,31 @@ membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisa
                             </div>
                         </div>
                     </div>
+                    <div className='overflow-hidden flex rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110 flex-col relative'
+                        onClick={() => onImageClick(Film5, `Jatuh Cinta Seperti Di Film Film`, true, {
+                            isBottom: false,
+                            isTop: false,
+                            top: 3,
+                            titleImage: JatuhCinta,
+                            titlePosition: 'absolute -bottom-5 left-5',
+                            titleBottom: "Groom's Favorite"
+                        })}
+                    >
+                        <Image
+                            src={Film5} 
+                            alt="Film 1"
+                            height={140} 
+                            width={140} 
+                        />
+                        <Image
+                            src={JatuhCinta} 
+                            alt="Jatuh cinta seperti di film film"
+                            height={140} 
+                            width={140} 
+                            className='absolute -bottom-6'
+                        />
+                    </div>
+                    
                     <div className='overflow-hidden relative rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110'
                         onClick={() => onImageClick(Film4, `Perfect Date`, true, {
                             isBottom: false,
@@ -396,6 +360,43 @@ membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisa
                             width={140} 
                             className='absolute -top-7 left-1'
                         />
+                    </div>
+                    <div className='overflow-hidden relative rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110 cursor-pointer'
+                        onClick={() => onImageClick(Film2, `Mohon Doa Restu`, true, {
+                            isBottom: true,
+                            isTop: true,
+                            top: 3,
+                            titleImage: MohonDoaRestu,
+                            titlePosition: 'absolute -bottom-10 left-5',
+                            titleBottom: "Groom's Favorite"
+                        })}
+                    >   
+                        <div className='absolute top-0 right-0 z-30'>
+                            <div className='bg-red-600 flex flex-col text-xs text-white px-1.5 py-0.5 justify-center items-center rounded-bl-md'>
+                                <p className='text-[5px] -mt-1'>TOP</p>
+                                <p className='-mt-1.5 font-bold'>3</p>
+                            </div>
+                        </div>
+                        <Image
+                            src={Film2} 
+                            alt="Film 2"
+                            height={140} 
+                            width={140} 
+                            
+                        />
+                         <Image
+                            src={MohonDoaRestu} 
+                            alt="Mohon doa restu"
+                            height={140} 
+                            width={140} 
+                            className='absolute -bottom-1'
+                        />
+                        <div className='absolute bottom-2 px-1 z-20'>
+                            <div className='flex bg-red-600 rounded px-2.5 py-1 text-[10px] font-bold'>
+                                <p>{`Groom's Favorite`}</p>
+                            </div>
+                        </div>
+                        
                     </div>
                     <div className='overflow-hidden flex rounded-md transition-transform duration-200 ease-in-out transform hover:scale-110'
                         onClick={() => onImageClick(Film1, `Tune In For Love`, true, {
@@ -494,7 +495,7 @@ membahas beberapa rencana melalui pesan SMS dan telpon karena kami berdua dipisa
                 <h2 className='font-bold text-lg'>Wedding Gift</h2>
                 <div className='flex flex-col items-center text-center font-poppins'>
                     <p>BANK: B N I</p>
-                    <p>- a/n : Darmayanti</p>
+                    <p>- a/n : Darmawati</p>
                     <Image
                         src={Bank} 
                         alt="Bank"
