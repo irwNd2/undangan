@@ -143,7 +143,7 @@ function MainUndangan() {
                     height={400} 
                     width={400} 
                     className='rounded cursor-pointer'
-                    onClick={() => onImageClick(Picture2, 'Jira dan Acha')}
+                    onClick={() => onImageClick(Picture2, 'Indra dan Darma')}
                 />
                 <div className='flex flex-col gap-2 text-sm text-gray-400 italic'>
                     <p>{`Dalam perjalanan hidup yang penuh warna ini, kami telah menemukan kebahagiaan yang tak ternilai saling melengkapi satu sama lain. Dengan penuh rasa syukur dan cinta, kami ingin berbagi momen istimewa ini bersama orang-orang terdekat.`}</p>
